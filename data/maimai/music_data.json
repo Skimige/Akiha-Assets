@@ -40172,7 +40172,7 @@
             "bpm": 175,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "10202": {
@@ -54047,80 +54047,6 @@
             "is_new": false
         }
     },
-    "11197": {
-        "id": "11197",
-        "title": "劣等上等",
-        "type": "DX",
-        "ds": [
-            4.0,
-            6.5,
-            10.0,
-            13.2
-        ],
-        "level": [
-            "4",
-            "6",
-            "10",
-            "13"
-        ],
-        "cids": [
-            8908,
-            8909,
-            8910,
-            8911
-        ],
-        "charts": [
-            {
-                "notes": [
-                    78,
-                    9,
-                    4,
-                    4,
-                    6
-                ],
-                "charter": "-"
-            },
-            {
-                "notes": [
-                    134,
-                    10,
-                    8,
-                    33,
-                    4
-                ],
-                "charter": "-"
-            },
-            {
-                "notes": [
-                    222,
-                    28,
-                    37,
-                    68,
-                    14
-                ],
-                "charter": "華火職人"
-            },
-            {
-                "notes": [
-                    368,
-                    21,
-                    88,
-                    35,
-                    36
-                ],
-                "charter": "サファ太"
-            }
-        ],
-        "basic_info": {
-            "title": "劣等上等",
-            "artist": "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-            "genre": "niconico & VOCALOID",
-            "bpm": 160,
-            "release_date": "",
-            "from": "maimai でらっくす PRiSM",
-            "is_new": false
-        }
-    },
     "11198": {
         "id": "11198",
         "title": "アスノヨゾラ哨戒班",
@@ -55450,80 +55376,6 @@
             "bpm": 180,
             "release_date": "",
             "from": "maimai でらっくす Splash",
-            "is_new": false
-        }
-    },
-    "11218": {
-        "id": "11218",
-        "title": "自傷無色",
-        "type": "DX",
-        "ds": [
-            2.0,
-            5.8,
-            9.0,
-            12.8
-        ],
-        "level": [
-            "2",
-            "5",
-            "9",
-            "12+"
-        ],
-        "cids": [
-            8912,
-            8913,
-            8914,
-            8915
-        ],
-        "charts": [
-            {
-                "notes": [
-                    68,
-                    4,
-                    2,
-                    15,
-                    2
-                ],
-                "charter": "-"
-            },
-            {
-                "notes": [
-                    140,
-                    10,
-                    9,
-                    13,
-                    5
-                ],
-                "charter": "-"
-            },
-            {
-                "notes": [
-                    101,
-                    58,
-                    18,
-                    30,
-                    3
-                ],
-                "charter": "Jack"
-            },
-            {
-                "notes": [
-                    289,
-                    23,
-                    85,
-                    28,
-                    7
-                ],
-                "charter": "はっぴー"
-            }
-        ],
-        "basic_info": {
-            "title": "自傷無色",
-            "artist": "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-            "genre": "niconico & VOCALOID",
-            "bpm": 120,
-            "release_date": "",
-            "from": "maimai でらっくす PRiSM",
             "is_new": false
         }
     },
@@ -99455,80 +99307,6 @@
             "is_new": true
         }
     },
-    "11879": {
-        "id": "11879",
-        "title": "Xaleid◆scopiX (2)",
-        "type": "DX",
-        "ds": [
-            7.9,
-            11.0,
-            13.7,
-            14.9
-        ],
-        "level": [
-            "7+",
-            "11",
-            "13+",
-            "14+"
-        ],
-        "cids": [
-            9637,
-            9638,
-            9639,
-            9640
-        ],
-        "charts": [
-            {
-                "notes": [
-                    248,
-                    15,
-                    6,
-                    20,
-                    85
-                ],
-                "charter": "-"
-            },
-            {
-                "notes": [
-                    420,
-                    43,
-                    9,
-                    28,
-                    92
-                ],
-                "charter": "-"
-            },
-            {
-                "notes": [
-                    515,
-                    93,
-                    45,
-                    28,
-                    138
-                ],
-                "charter": "-"
-            },
-            {
-                "notes": [
-                    917,
-                    89,
-                    105,
-                    47,
-                    250
-                ],
-                "charter": "-"
-            }
-        ],
-        "basic_info": {
-            "title": "Xaleid◆scopiX (2)",
-            "artist": "xi",
-            "genre": "舞萌",
-            "bpm": 180,
-            "release_date": "",
-            "from": "maimai でらっくす PRiSM PLUS",
-            "is_new": true
-        }
-    },
     "11880": {
         "id": "11880",
         "title": "CiRCLE CAMPAiGN",
@@ -99600,7 +99378,7 @@
             "bpm": 182,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11881": {
@@ -99674,7 +99452,7 @@
             "bpm": 192,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11882": {
@@ -99748,7 +99526,7 @@
             "bpm": 200,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11899": {
@@ -99822,7 +99600,7 @@
             "bpm": 180,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11900": {
@@ -99896,7 +99674,7 @@
             "bpm": 220,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11906": {
@@ -99983,7 +99761,7 @@
             "bpm": 180,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11907": {
@@ -100057,7 +99835,7 @@
             "bpm": 180,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11908": {
@@ -100131,7 +99909,7 @@
             "bpm": 220,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11909": {
@@ -100205,7 +99983,7 @@
             "bpm": 130,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11911": {
@@ -100279,7 +100057,7 @@
             "bpm": 118,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11912": {
@@ -100353,7 +100131,7 @@
             "bpm": 143,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11916": {
@@ -100427,7 +100205,7 @@
             "bpm": 188,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11917": {
@@ -100501,7 +100279,7 @@
             "bpm": 150,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11918": {
@@ -100575,7 +100353,7 @@
             "bpm": 256,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "11919": {
@@ -101019,7 +100797,7 @@
             "bpm": 188,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "12025": {
@@ -101268,7 +101046,7 @@
             "bpm": 145,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "100220": {
@@ -102846,7 +102624,7 @@
             "bpm": 155,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "111557": {
@@ -103117,7 +102895,7 @@
             "bpm": 160,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "111697": {
@@ -103152,7 +102930,7 @@
             "bpm": 173,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "111714": {
@@ -103484,7 +103262,7 @@
             "bpm": 220,
             "release_date": "",
             "from": "maimai でらっくす CiRCLE",
-            "is_new": false
+            "is_new": true
         }
     },
     "120227": {
