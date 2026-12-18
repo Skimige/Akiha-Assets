@@ -616,7 +616,7 @@
         "address": "天津市和平区小白楼街兴安路166号3030室恒隆广场汤姆熊欢乐世界"
     },
     "1205": {
-        "machineCount": 1,
+        "machineCount": 2,
         "id": "1205",
         "province": "山西",
         "arcadeName": "阿凡达电玩山西太原柳巷店",
@@ -1886,14 +1886,6 @@
         "arcadeName": "星城战记衡阳万达店",
         "mall": "星城战记衡阳万达店",
         "address": "湖南省衡阳市珠晖区酃湖万达广场2楼星城战记"
-    },
-    "1522": {
-        "machineCount": 2,
-        "id": "1522",
-        "province": "湖南",
-        "arcadeName": "子洋联盟长沙望城奥莱店",
-        "mall": "子洋联盟长沙望城奥莱店",
-        "address": "湖南省长沙市望城区金星北路砂之船奥莱3楼子洋联盟动漫体验中心"
     },
     "1523": {
         "machineCount": 1,
@@ -23912,7 +23904,7 @@
         "address": "浙江省台州市路桥区吾悦广场3楼"
     },
     "5285": {
-        "machineCount": 1,
+        "machineCount": 2,
         "id": "5285",
         "province": "上海",
         "arcadeName": "极速时代上海江桥万达店",
